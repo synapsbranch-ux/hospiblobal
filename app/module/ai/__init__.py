@@ -1,0 +1,3 @@
+"""
+HOSPIGLOBAL - AI Module
+"""
